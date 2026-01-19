@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EchoMind | Interface</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo-area" style="text-decoration: none; color: white;">
+          <img src="assets/logo.png" alt="EchoMind Logo" class="logo-img">
+          <span class="neon-text">EchoMind OS</span>
+        </a>
+        <div style="display: flex; gap: 20px; align-items: center;">
+          <span style="color: var(--text-muted); font-size: 0.9rem;">Connected: <span
+              style="color: var(--accent-success);">Neural Link V2</span></span>
+          <div
+            style="width: 35px; height: 35px; background: var(--bg-card); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid var(--glass-border);">
+            <i class="fas fa-user"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="dashboard-grid">
+      <!-- LEFT COLUMN: Insights & Calendar -->
+      <div class="col-sidebar">
+        <!-- Neural Status Card -->
+        <div class="glass-panel" style="padding: 20px; margin-bottom: 20px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+            <h4 style="margin: 0;">Neural Status</h4>
+            <div
+              style="width: 10px; height: 10px; background: var(--accent-success); border-radius: 50%; box-shadow: 0 0 10px var(--accent-success);">
+            </div>
+          </div>
+          <div
+            style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 5px;">
+            <span>Signal Latency</span>
+            <span class="telemetry-value" style="color: var(--white);">12ms</span>
+          </div>
+          <div
+            style="width: 100%; height: 4px; background: rgba(255,255,255,0.1); border-radius: 2px; margin-bottom: 15px;">
+            <div style="width: 95%; height: 100%; background: var(--accent-success); border-radius: 2px;"></div>
+          </div>
+
+          <div
+            style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 5px;">
+            <span>Cognitive Load</span>
+            <span class="telemetry-value" style="color: var(--secondary-neon);">64%</span>
+          </div>
+          <div style="width: 100%; height: 4px; background: rgba(255,255,255,0.1); border-radius: 2px;">
+            <div style="width: 64%; height: 100%; background: var(--secondary-neon); border-radius: 2px;"></div>
+          </div>
+        </div>
+
+        <div class="glass-panel calendar-module" style="padding: 20px;">
+          <h4 style="margin-bottom: 15px; display: flex; justify-content: space-between;">
+            <span>December 2025</span>
+            <i class="fas fa-calendar-alt" style="color: var(--secondary-neon);"></i>
+          </h4>
+          <div class="calendar-grid">
+            <div class="cal-day-header">M</div>
+            <div class="cal-day-header">T</div>
+            <div class="cal-day-header">W</div>
+            <div class="cal-day-header">T</div>
+            <div class="cal-day-header">F</div>
+            <div class="cal-day-header">S</div>
+            <div class="cal-day-header">S</div>
+
+            <!-- Filling explicit days for demo -->
+            <div class="cal-day" style="color: #444;">29</div>
+            <div class="cal-day" style="color: #444;">30</div>
+            <div class="cal-day">1</div>
+            <div class="cal-day">2</div>
+            <div class="cal-day energy">3</div>
+            <div class="cal-day">4</div>
+            <div class="cal-day">5</div>
+            <div class="cal-day">6</div>
+            <div class="cal-day burnout">7</div>
+            <div class="cal-day">8</div>
+            <div class="cal-day">9</div>
+            <div class="cal-day">10</div>
+            <div class="cal-day energy today">11</div>
+            <div class="cal-day">12</div>
+            <div class="cal-day">13</div>
+            <div class="cal-day">14</div>
+            <div class="cal-day burnout">15</div>
+            <div class="cal-day">16</div>
+            <div class="cal-day">17</div>
+            <div class="cal-day">18</div>
+            <div class="cal-day">19</div>
+            <div class="cal-day">20</div>
+            <div class="cal-day">21</div>
+            <div class="cal-day energy">23</div>
+            <div class="cal-day">24</div>
+            <div class="cal-day">25</div>
+            <div class="cal-day">26</div>
+            <div class="cal-day">27</div>
+            <div class="cal-day">28</div>
+            <div class="cal-day">29</div>
+            <div class="cal-day">30</div>
+            <div class="cal-day">31</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MIDDLE COLUMN: Visualizer & Recording -->
+      <section class="col-main">
+        <!-- Telemetry Header -->
+        <div style="display: flex; gap: 10px; margin-bottom: -10px; width: 100%;">
+          <div class="glass-panel"
+            style="flex: 1; padding: 10px; display: flex; flex-direction: column; align-items: center;">
+            <span style="font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase;">Alpha Waves</span>
+            <span class="telemetry-hz" id="val-alpha" style="font-family: monospace; color: var(--primary-neon);">8.4
+              Hz</span>
+          </div>
+          <div class="glass-panel"
+            style="flex: 1; padding: 10px; display: flex; flex-direction: column; align-items: center;">
+            <span style="font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase;">Beta Waves</span>
+            <span class="telemetry-hz" id="val-beta" style="font-family: monospace; color: var(--secondary-neon);">16.2
+              Hz</span>
+          </div>
+          <div class="glass-panel"
+            style="flex: 1; padding: 10px; display: flex; flex-direction: column; align-items: center;">
+            <span style="font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase;">Coherence</span>
+            <span class="telemetry-hz" id="val-coherence"
+              style="font-family: monospace; color: var(--accent-success);">94%</span>
+          </div>
+        </div>
+
+        <div class="glass-panel recording-module">
+          <div style="position: absolute; top: 20px; right: 20px; display: flex; gap: 10px;">
+            <div class="glass-panel" style="padding: 5px 15px; font-size: 0.8rem; border-radius: 20px;">
+              Input: <span style="color: var(--primary-neon);">Neural Link + Audio</span>
+            </div>
+          </div>
+
+          <div class="visualizer-circle"
+            style="width: 250px; height: 250px; margin-bottom: 20px; border-width: 3px; box-shadow: 0 0 50px rgba(0, 243, 255, 0.1);">
+            <i class="fas fa-brain" style="font-size: 5rem; color: rgba(255,255,255,0.7); transition: 0.3s;"></i>
+          </div>
+
+          <button class="mic-btn flex-center" style="width: 80px; height: 80px; font-size: 2rem;">
+            <i class="fas fa-microphone"></i>
+          </button>
+          <p id="rec-status" style="margin-top: 20px; font-weight: 500; letter-spacing: 1px;">Ready to Listen</p>
+
+          <!-- Realtime Emotions -->
+          <div style="display: flex; gap: 20px; margin-top: 30px; width: 90%; margin-bottom: 20px;">
+            <div style="flex: 1;">
+              <div style="display: flex; justify-content: space-between; font-size: 0.8rem; margin-bottom: 5px;">
+                <span>Anxiety</span>
+                <span id="val-anxiety" style="color: var(--accent-danger);">12%</span>
+              </div>
+              <div class="emotion-bar">
+                <div id="bar-anxiety" class="emotion-fill" style="width: 12%; background: var(--accent-danger);"></div>
+              </div>
+            </div>
+            <div style="flex: 1;">
+              <div style="display: flex; justify-content: space-between; font-size: 0.8rem; margin-bottom: 5px;">
+                <span>Flow State</span>
+                <span id="val-creativity" style="color: var(--primary-neon);">84%</span>
+              </div>
+              <div class="emotion-bar">
+                <div id="bar-creativity" class="emotion-fill" style="width: 84%; background: var(--primary-neon);">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Control Center -->
+          <div class="glass-panel"
+            style="width: 100%; padding: 15px; display: flex; justify-content: space-around; background: rgba(0,0,0,0.2);">
+            <button class="btn-glass" id="btn-reset" style="padding: 8px 20px; font-size: 0.85rem;"><i
+                class="fas fa-undo"></i> Reset</button>
+            <button class="btn-glass" id="btn-save" style="padding: 8px 20px; font-size: 0.85rem;"><i
+                class="fas fa-save"></i> Save Session</button>
+            <button class="btn-glass" id="btn-settings" style="padding: 8px 20px; font-size: 0.85rem;"><i
+                class="fas fa-cog"></i> Config</button>
+          </div>
+        </div>
+
+        <div class="glass-panel insights-module" style="padding: 20px;">
+          <div
+            style="position: sticky; top: 0; background: transparent; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 15px; display: flex; justify-content: space-between; align-items: center;">
+            <h4 class="neon-text"><i class="fas fa-stream"></i> Stream</h4>
+            <div style="display: flex; gap: 10px;">
+              <span class="tab-active"
+                style="cursor: pointer; font-size: 0.8rem; color: #fff; border-bottom: 2px solid var(--primary-neon);">Live</span>
+              <span class="tab-inactive"
+                style="cursor: pointer; font-size: 0.8rem; color: var(--text-muted);">History</span>
+            </div>
+          </div>
+          <div id="insights-feed">
+            <div class="insight-item" style="border-left-color: var(--text-muted); color: var(--text-muted);">
+              Waiting for input data...
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN: To-Do List -->
+      <div class="col-sidebar">
+        <div class="glass-panel todo-module" style="padding: 20px; display: flex; flex-direction: column;">
+          <h4 class="neon-text-purple"
+            style="margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center;">
+            <span>Tasks</span>
+            <span
+              style="font-size: 0.7rem; background: rgba(255,255,255,0.1); padding: 2px 8px; border-radius: 10px;">Auto-Extract</span>
+          </h4>
+
+          <div class="todo-list" id="todo-container">
+            <!-- Items injected by JS -->
+          </div>
+        </div>
+
+        <div class="glass-panel"
+          style="padding: 20px; height: 180px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+          <div style="font-size: 2.5rem; margin-bottom: 10px; filter: drop-shadow(0 0 10px var(--accent-success));">🔋
+          </div>
+          <h4>Neural Battery</h4>
+          <div style="font-size: 1.5rem; font-weight: 700; color: var(--accent-success);">84%</div>
+          <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 5px;">Est. 6 hours of focus left.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>

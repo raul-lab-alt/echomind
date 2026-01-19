@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EchoMind | Your Second Brain</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <a href="#" class="logo-area" style="text-decoration: none; color: white;">
+          <img src="assets/logo.png" alt="EchoMind Logo" class="logo-img">
+          <span class="neon-text">EchoMind</span>
+        </a>
+        <nav style="display: flex; gap: 30px;">
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#how-it-works" class="nav-link">How It Works</a>
+          <a href="#pricing" class="nav-link">Pricing</a>
+        </nav>
+        <div style="display: flex; gap: 15px;">
+          <a href="demo.html" class="btn-glass">Log In</a>
+          <a href="demo.html" class="btn-primary">Try Demo</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: hidden; z-index: -1;">
+        <div
+          style="position: absolute; top: 20%; left: 20%; width: 300px; height: 300px; background: var(--secondary-neon); filter: blur(150px); opacity: 0.2;">
+        </div>
+        <div
+          style="position: absolute; bottom: 20%; right: 20%; width: 400px; height: 400px; background: var(--primary-neon); filter: blur(150px); opacity: 0.2;">
+        </div>
+      </div>
+
+      <div style="animation: float 6s ease-in-out infinite;">
+        <img src="assets/logo.png" alt="Holographic Brain"
+          style="width: 180px; opacity: 1; filter: drop-shadow(0 0 30px rgba(0, 243, 255, 0.5)); margin-bottom: 40px;">
+      </div>
+
+      <h1>
+        Turn chaotic thoughts into <br>
+        <span class="gradient-text neon-text-purple">organized clarity.</span>
+      </h1>
+
+      <p>
+        The first AI-powered neural recorder. EchoMind listens to your voice notes, analyzes your emotional context, and
+        builds a roadmap for your future self.
+      </p>
+
+      <div style="display: flex; gap: 20px;">
+        <a href="demo.html" class="btn-primary">Start Analyzing Now</a>
+        <a href="#how-it-works" class="btn-glass">Learn More</a>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works" class="container" style="padding: 100px 20px; text-align: center;">
+      <p class="neon-text"
+        style="text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; margin-bottom: 20px;">Workflow</p>
+      <h2 style="font-size: 3rem; margin-bottom: 80px;">From Speech to Structure</h2>
+
+      <div class="grid-3" style="text-align: left;">
+        <div class="glass-panel" style="padding: 40px;">
+          <span style="font-size: 4rem; color: rgba(255,255,255,0.1); font-weight: 700;">01</span>
+          <h3 style="font-size: 1.8rem; margin: 20px 0 10px; color: var(--primary-neon);">Record</h3>
+          <p style="color: var(--text-muted);">Speak freely. Rant about your day, brainstorm ideas, or whisper your
+            fears. No need to be organized—we handle the structure.</p>
+        </div>
+        <div class="glass-panel" style="padding: 40px;">
+          <span style="font-size: 4rem; color: rgba(255,255,255,0.1); font-weight: 700;">02</span>
+          <h3 style="font-size: 1.8rem; margin: 20px 0 10px; color: var(--secondary-neon);">Analyze & Visualize</h3>
+          <p style="color: var(--text-muted);">Our Neural Engine detects emotional spikes and extracts key insights,
+            creating a visual map of your mental state.</p>
+        </div>
+        <div class="glass-panel" style="padding: 40px;">
+          <span style="font-size: 4rem; color: rgba(255,255,255,0.1); font-weight: 700;">03</span>
+          <h3 style="font-size: 1.8rem; margin: 20px 0 10px; color: var(--primary-neon);">Act & Predict</h3>
+          <p style="color: var(--text-muted);">Receive actionable to-do lists and burnout warnings. EchoMind doesn't
+            just record the past; it predicts your future efficiency.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="container features-container">
+      <h2 class="section-title" style="text-align: center; margin-bottom: 80px; font-size: 3rem;">Beyond Voice Memos
+      </h2>
+      <div class="grid-3">
+        <div class="glass-panel" style="padding: 40px; text-align: center;">
+          <div class="feature-icon-lg">🌊</div>
+          <h3>Emotional Waveform</h3>
+          <p style="margin-top: 15px; color: var(--text-muted);">See exactly when you felt stress, joy, or hesitation.
+            Understand the 'why' behind your words.</p>
+        </div>
+        <div class="glass-panel" style="padding: 40px; text-align: center;">
+          <div class="feature-icon-lg">🎧</div>
+          <h3>Insight Playback</h3>
+          <p style="margin-top: 15px; color: var(--text-muted);">Re-listen to your thoughts with AI commentary overlay.
+            It's like a director's cut of your own mind.</p>
+        </div>
+        <div class="glass-panel" style="padding: 40px; text-align: center;">
+          <div class="feature-icon-lg">🔮</div>
+          <h3>Predictive Calendar</h3>
+          <p style="margin-top: 15px; color: var(--text-muted);">"You seem stressed every Tuesday." EchoMind learns your
+            cycles and schedules rest before you break.</p>
+        </div>
+        <div class="glass-panel" style="padding: 40px; text-align: center;">
+          <div class="feature-icon-lg">�</div>
+          <h3>Auto-Actions</h3>
+          <p style="margin-top: 15px; color: var(--text-muted);">Mentioning tasks like "Buy milk" or "Email boss"
+            automatically populates your integrated To-Do list.</p>
+        </div>
+        <div class="glass-panel" style="padding: 40px; text-align: center;">
+          <div class="feature-icon-lg">🛡️</div>
+          <h3>Privacy Core</h3>
+          <p style="margin-top: 15px; color: var(--text-muted);">Military-grade encryption for your deepest thoughts.
+            Your mind is your sanctuary.</p>
+        </div>
+        <div class="glass-panel" style="padding: 40px; text-align: center;">
+          <div class="feature-icon-lg">☁️</div>
+          <h3>Neural Cloud</h3>
+          <p style="margin-top: 15px; color: var(--text-muted);">Seamlessly sync across all devices. Start a thought on
+            your watch, finish it on your desktop.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="container pricing-section">
+      <h2 class="section-title neon-text-purple" style="text-align: center; margin-bottom: 50px; font-size: 3rem;">
+        Investment in Self</h2>
+      <div class="pricing-cards">
+        <div class="price-card glass-panel" style="transform: scale(0.95);">
+          <h3>Starter</h3>
+          <span class="price-amount">$0</span>
+          <ul class="price-features">
+            <li>✔ 20 Analyses/mo</li>
+            <li>✔ Basic Trend Reports</li>
+            <li>✔ 7-Day History</li>
+          </ul>
+          <a href="#" class="btn-glass" style="margin-top: 20px; display:inline-block; width: 100%;">Create Account</a>
+        </div>
+        <div class="price-card glass-panel premium">
+          <div
+            style="position: absolute; top: 0; right: 0; background: var(--secondary-neon); font-size: 0.8rem; padding: 5px 15px; border-bottom-left-radius: 10px;">
+            RECOMMENDED</div>
+          <h3 class="neon-text-purple">Visionary</h3>
+          <span class="price-amount">$4.99<span style="font-size: 1rem; color: var(--text-muted);">/mo</span></span>
+          <ul class="price-features">
+            <li>✔ <strong>Unlimited</strong> Entries</li>
+            <li>✔ Deep Emotional Analytics</li>
+            <li>✔ Future You Predictions</li>
+            <li>✔ Full AI Coach Mode</li>
+          </ul>
+          <a href="demo.html" class="btn-primary" style="margin-top: 20px; width: 100%;">Go Premium</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="container" style="padding: 100px 20px; text-align: center;">
+      <div class="glass-panel" style="padding: 60px; max-width: 800px; margin: 0 auto; position: relative;">
+        <div style="font-size: 4rem; position: absolute; top: 20px; left: 30px; opacity: 0.1;">"</div>
+        <p style="font-size: 1.5rem; font-weight: 300; font-style: italic; margin-bottom: 30px;">
+          I used to just vent into my voice memos and forget about them. EchoMind actually listens. It told me I was
+          burning out before I even felt it. It's terrifyingly good.
+        </p>
+        <div style="display: flex; align-items: center; justify-content: center; gap: 15px;">
+          <div style="width: 50px; height: 50px; background: #ddd; border-radius: 50%;"></div>
+          <div style="text-align: left;">
+            <span style="display: block; font-weight: 700;">Sarah Jenkins</span>
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Product Designer @ TechFlow</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer
+    style="background: rgba(0,0,0,0.5); padding: 60px 0; margin-top: 50px; border-top: 1px solid var(--glass-border);">
+    <div class="container" style="text-align: center; color: var(--text-muted);">
+      <img src="assets/logo.png" style="width: 50px; margin-bottom: 20px; opacity: 0.5;">
+      <p>&copy; 2025 EchoMind Inc. | Privacy Policy | Terms of Service</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
